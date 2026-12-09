@@ -252,17 +252,20 @@ document.addEventListener('DOMContentLoaded', () => {
             const ny = Math.max(-1, Math.min(1, (e.clientY - centerY) / (window.innerHeight * 0.45)));
 
             // Extrusion & shadow project away from cursor light source while letters tilt subtly toward it
-            target.sx = -nx * 1.15;
-            target.sy = -ny * 1.15;
-            target.rx = nx * 6.5;
-            target.ry = -ny * 6.0;
+            target.sx = -nx * 1.0;
+            target.sy = -ny * 1.0;
+            target.rx = nx * 5.0;
+            target.ry = -ny * 4.5;
             scheduleTick();
         });
 
-        document.addEventListener('pointerleave', () => {
+        const reset3d = () => {
             Object.assign(target, defaultState);
             scheduleTick();
-        });
+        };
+
+        document.documentElement.addEventListener('pointerleave', reset3d);
+        window.addEventListener('blur', reset3d);
     }
 
     // Subtle scroll reveal

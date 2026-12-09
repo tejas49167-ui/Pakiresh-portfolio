@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://pakiresh.vercel.app/</loc>
+        <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://pakiresh.vercel.app/photo1.jpg</image:loc>
+            <image:title>Pakiresh P Handi Portrait</image:title>
+            <image:caption>Pakiresh P Handi — BPT Medical Student from Bengaluru, Karnataka</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://pakiresh.vercel.app/photo2.jpg</image:loc>
+            <image:title>Pakiresh P Handi — Fitness and Dance</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://pakiresh.vercel.app/photo3.jpg</image:loc>
+            <image:title>Pakiresh P Handi</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://pakiresh.vercel.app/marks-puc.jpg</image:loc>
+            <image:title>Pakiresh P Handi — 12th PUC Marks Card (Aurobindo PU College)</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://pakiresh.vercel.app/marks-sslc.jpg</image:loc>
+            <image:title>Pakiresh P Handi — 10th SSLC Marks Card (Aurobindo School)</image:title>
+        </image:image>
+    </url>
+</urlset>
