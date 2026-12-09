@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pakiresh P Handi — BPT Student, Dancer &amp; Fitness Enthusiast</title>
+    <meta name="description" content="Portfolio of Pakiresh P Handi — BPT Medical Student from Bengaluru, Karnataka. Physiotherapy, fitness, dance, and sports." />
+    <link rel="icon" type="image/jpeg" href="photo3.jpg" />
+    <link rel="apple-touch-icon" href="photo3.jpg" />
+
+    <!-- Google Fonts: Inter for Apple-style display/UI + Outfit 800/900 for big readable 3D hero block name -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ==================== STICKY HEADER ==================== -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#top" class="brand-logo" aria-label="Pakiresh">
+                <span class="brand-letters" aria-hidden="true"><span>P</span><span>A</span><span>K</span><span>I</span><span>R</span><span>E</span><span>S</span><span>H</span></span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary Navigation">
+                <a href="#about">About</a>
+                <a href="#academics">Academics</a>
+                <a href="#passions">Passions</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button
+                id="mobile-menu-btn"
+                class="mobile-menu-btn"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mobile-nav"
+                aria-label="Open menu"
+            >
+                <span class="hamburger-lines" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+            <div class="container mobile-nav-inner">
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#academics" class="mobile-link">Academics</a>
+                <a href="#passions" class="mobile-link">Passions</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+
+                    <h1 class="hero-name">
+                        <span id="hero-name-3d" class="hero-name-3d">PAKIRESH P HANDI</span>
+                    </h1>
+                    <span class="hero-eyebrow">Medical Student &middot; Bengaluru, Karnataka</span>
+
+                    <p class="lead-text">
+                        Blending medical discipline in Physiotherapy with daily strength training, expressive dance, and competitive sports.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#academics" class="btn btn-sky">Academic Record</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+
+                <!-- Portrait Photo Slot (photo1.jpg) -->
+                <div class="editorial-photo-wrap">
+                    <img
+                        src="photo1.jpg"
+                        alt="Pakiresh P Handi Portrait"
+                        class="editorial-photo"
+                        onerror="this.style.display='none'; this.nextElementSibling.classList.add('show');"
+                    />
+                    <div class="photo-fallback" aria-hidden="true">
+                        <span class="photo-fallback-title">Photo 1</span>
+                        <span class="photo-fallback-hint">Add <strong>photo1.jpg</strong> to project root</span>
+                    </div>
+
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT & LANGUAGES SECTION ==================== -->
+        <section id="about" class="section">
+            <div class="container reveal">
+                <h2 class="section-heading">ABOUT</h2>
+
+                <div class="about-grid">
+                    <div class="about-bio">
+                        <p>
+                            I am <strong>Pakiresh P Handi</strong>, a 2nd-year Bachelor of Physiotherapy (BPT) medical student based in Bengaluru, Karnataka. My focus is on understanding human movement, recovery, and physical performance—combining clinical healthcare knowledge with the discipline of fitness and the rhythm of dance.
+                        </p>
+
+                        <div class="languages-block">
+                            <p class="languages-label">I do speak</p>
+                            <ul class="languages-list">
+                                <li>Kannada</li>
+                                <li>English</li>
+                                <li>Hindi</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Lifestyle Photo Slot (photo2.jpg) -->
+                    <div class="editorial-photo-wrap">
+                        <img
+                            src="photo2.jpg"
+                            alt="Pakiresh P Handi — Fitness and Dance"
+                            class="editorial-photo"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.add('show');"
+                        />
+                        <div class="photo-fallback" aria-hidden="true">
+                            <span class="photo-fallback-title">Photo 2</span>
+                            <span class="photo-fallback-hint">Add <strong>photo2.jpg</strong> to project root</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ACADEMICS & MARKS CARDS SECTION ==================== -->
+        <section id="academics" class="section">
+            <div class="container reveal">
+                <h2 class="section-heading">ACADEMICS</h2>
+
+                <!-- Open Hairline Timeline -->
+                <div class="academic-list">
+                    <div class="academic-row">
+                        <span class="academic-tag">Currently</span>
+                        <div class="academic-info">
+                            <h3 class="academic-title">Bachelor of Physiotherapy (BPT)</h3>
+                            <p class="academic-sub">2nd Year Medical Student</p>
+                        </div>
+                        <div class="academic-score">2ND YEAR</div>
+                    </div>
+
+                    <div class="academic-row">
+                        <span class="academic-tag">12th / PUC</span>
+                        <div class="academic-info">
+                            <h3 class="academic-title">Aurobindo PU College</h3>
+                            <p class="academic-sub">Pre-University Education</p>
+                        </div>
+                        <div class="academic-score">529 / 600 <span>(88.17%)</span></div>
+                    </div>
+
+                    <div class="academic-row">
+                        <span class="academic-tag">10th / SSLC</span>
+                        <div class="academic-info">
+                            <h3 class="academic-title">Aurobindo School</h3>
+                            <p class="academic-sub">Secondary School Leaving Certificate</p>
+                        </div>
+                        <div class="academic-score">591 / 625 <span>(94.56%)</span></div>
+                    </div>
+                </div>
+
+                <!-- Interactive Marks Card Image Viewer -->
+                <div class="marks-viewer">
+                    <div class="marks-tabs" role="tablist" aria-label="Marks Card Selector">
+                        <span id="marks-tab-indicator" class="marks-tab-indicator" aria-hidden="true"></span>
+                        <button
+                            id="tab-puc"
+                            type="button"
+                            role="tab"
+                            aria-selected="true"
+                            class="marks-tab-btn active"
+                            onclick="switchMarksTab('puc')"
+                        >
+                            <span class="marks-tab-title">12th PUC<span class="marks-tab-word"> Marks</span></span>
+                            <span class="marks-tab-score">(529/600)</span>
+                        </button>
+                        <button
+                            id="tab-sslc"
+                            type="button"
+                            role="tab"
+                            aria-selected="false"
+                            class="marks-tab-btn"
+                            onclick="switchMarksTab('sslc')"
+                        >
+                            <span class="marks-tab-title">10th SSLC<span class="marks-tab-word"> Marks</span></span>
+                            <span class="marks-tab-score">(591/625)</span>
+                        </button>
+                    </div>
+
+                    <div class="marks-display-wrap">
+                        <button
+                            id="marks-img-trigger"
+                            type="button"
+                            class="marks-img-trigger"
+                            onclick="openLightbox()"
+                            aria-label="Open enlarged marks card"
+                        >
+                            <img
+                                id="marks-img-puc"
+                                src="marks-puc.jpg"
+                                alt="12th PUC Marks Card"
+                                class="marks-img marks-img-left is-active"
+                            />
+                            <img
+                                id="marks-img-sslc"
+                                src="marks-sslc.jpg"
+                                alt="10th SSLC Marks Card"
+                                class="marks-img marks-img-right"
+                            />
+                        </button>
+
+                        <div id="marks-fallback" class="marks-fallback" aria-hidden="true">
+                            <p id="marks-fallback-title" class="photo-fallback-title">12th PUC Marks Card</p>
+                            <p class="photo-fallback-hint">
+                                Place <strong id="marks-fallback-file">marks-puc.jpg</strong> in your project root.
+                            </p>
+                        </div>
+
+                        <div class="marks-caption-row">
+                            <span id="marks-caption-text" class="marks-caption-text">Aurobindo PU College &middot; 529 / 600 (88.17%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BEYOND MEDICINE (PASSIONS) ==================== -->
+        <section id="passions" class="section">
+            <div class="container reveal">
+                <h2 class="section-heading">BEYOND MEDICINE</h2>
+
+                <div class="passions-list">
+                    <div class="passion-row">
+                        <span class="passion-num">01</span>
+                        <h3 class="passion-title featured">Dance</h3>
+                        <p class="passion-desc">
+                            <strong>Excellent Dancer</strong> — High-energy choreography, strong rhythm, stage presence, and expressive body control.
+                        </p>
+                    </div>
+
+                    <div class="passion-row">
+                        <span class="passion-num">02</span>
+                        <h3 class="passion-title">Fitness &amp; Workout</h3>
+                        <p class="passion-desc">
+                            <strong>Dedicated Fitness Hobbyist</strong> — Consistent strength training and conditioning, applying physiotherapy fundamentals to everyday performance.
+                        </p>
+                    </div>
+
+                    <div class="passion-row">
+                        <span class="passion-num">03</span>
+                        <h3 class="passion-title">Sports &amp; Board Games</h3>
+                        <div class="passion-desc">
+                            <p>Active in both high-tempo outdoor sports and sharp indoor strategy games.</p>
+                            <div class="passion-inline-tags">
+                                <span>Cricket</span>
+                                <span aria-hidden="true">&middot;</span>
+                                <span>Badminton</span>
+                                <span aria-hidden="true">&middot;</span>
+                                <span>Chess</span>
+                                <span aria-hidden="true">&middot;</span>
+                                <span>Carrom</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="passion-row">
+                        <span class="passion-num">04</span>
+                        <h3 class="passion-title">Gaming</h3>
+                        <p class="passion-desc">
+                            <strong>FreeFire</strong> — Fast reflexes, tactical squad play, and competitive unwinding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT SECTION ==================== -->
+        <section id="contact" class="section">
+            <div class="container reveal">
+                <h2 class="section-heading">CONTACT</h2>
+
+                <div class="contact-grid">
+                    <!-- Direct Email & Location -->
+                    <div class="contact-direct">
+                        <p class="lead-text">
+                            Reach out for physiotherapy academic collaborations, dance &amp; fitness connections, or just to say hello.
+                        </p>
+
+                        <a href="mailto:pakireshphandi@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-email-display">
+                            pakireshphandi@gmail.com
+                        </a>
+
+                        <div class="contact-actions">
+                            <a href="mailto:pakireshphandi@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Send Email</a>
+                        </div>
+
+                        <div class="contact-meta">
+                            Location: Bengaluru, Karnataka, India
+                        </div>
+                    </div>
+
+                    <!-- Portrait Photo Slot (photo3.jpg) -->
+                    <div class="editorial-photo-wrap">
+                        <img
+                            src="photo3.jpg"
+                            alt="Pakiresh P Handi"
+                            class="editorial-photo"
+                            onerror="this.style.display='none'; this.nextElementSibling.classList.add('show');"
+                        />
+                        <div class="photo-fallback" aria-hidden="true">
+                            <span class="photo-fallback-title">Photo 3</span>
+                            <span class="photo-fallback-hint">Add <strong>photo3.jpg</strong> to project root</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== MINIMAL FOOTER ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; Pakiresh P Handi</span>
+            <span>BPT &middot; Bengaluru, Karnataka</span>
+        </div>
+    </footer>
+
+    <!-- ==================== FULLSCREEN LIGHTBOX MODAL ==================== -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged Marks Card">
+        <div class="lightbox-inner">
+            <div class="lightbox-bar">
+                <span id="lightbox-caption" class="lightbox-caption">12th PUC Marks Card</span>
+                <button type="button" class="lightbox-close" onclick="closeLightbox()">Close</button>
+            </div>
+            <img id="lightbox-img" alt="Enlarged Marks Card" class="lightbox-img" />
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
